@@ -12,6 +12,9 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddSingleton<AppDataStore>();
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IClientService, ClientService>();
+builder.Services.AddScoped<IDocumentService, DocumentService>();
+builder.Services.AddScoped<IMessageService, MessageService>();
+builder.Services.AddScoped<IWorkflowService, WorkflowService>();
 
 var app = builder.Build();
 
